@@ -67,4 +67,10 @@ Install **[Pit Lane Card](https://github.com/m3rg3d0wn/Pit-Lane)** via HACS for 
 
 ---
 
-*Disclaimer: This is an unofficial, non-commercial open-source community project for personal Home Assistant dashboards and is not affiliated with, endorsed by, or sponsored by INDYCAR, Penske Entertainment, Firestone, or ESPN.*
+## Disclaimer & Terms of Use
+
+
+- **Unofficial Community Project:** This is a free, open-source, non-commercial hobbyist integration for personal Home Assistant dashboards. It is **not** affiliated with, endorsed by, or sponsored by INDYCAR, Penske Entertainment, Firestone, or ESPN. All trademarks, series names, team names, and driver names belong to their respective owners.
+- **No Data Hosting or Redistribution:** This project runs strictly locally inside your own Home Assistant instance and does not host, proxy, rebroadcast, or redistribute any live telemetry, audio, or video.
+- **Third-Party Feed Terms:** Users choose their own data source (`Auto`, `IndyCar Race Control`, `ESPN`, a self-hosted/licensed `Custom JSON Feed URL`, or offline `Demo Mode`) and are solely responsible for ensuring their usage complies with the Terms of Use of whichever data source they configure.
+- **No Warranty:** Third-party public endpoints are undocumented and may change, rate-limit, or become unavailable without notice.
