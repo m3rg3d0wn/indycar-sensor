@@ -14,6 +14,17 @@ Designed to pair seamlessly with **[Pit Lane Card](https://github.com/m3rg3d0wn/
 | :---: | :---: |
 | ![Pit Lane Caution](pit-lane-caution.png) | ![Pit Lane Settings Drawer](pit-lane-settings-drawer.png) |
 
+## Live Feed Data Source Options
+
+When adding or configuring **IndyCar Sensor** in Home Assistant (**Settings → Devices & Services → IndyCar Sensor → Configure**), you can choose how to capture live IndyCar data (zero API keys required):
+
+| Option | Source | Best For |
+| --- | --- | --- |
+| **Auto *(Recommended)*** | IndyCar Race Control + automatic ESPN fallback | Best reliability: live Race Control flags, Push-to-Pass (P2P), and Firestone tyre compounds with automatic fallback to ESPN if unreachable. |
+| **Official IndyCar Race Control** | `https://indycar.blob.core.windows.net/racecontrol/timingscoring-ris.json` | Direct live Race Control telemetry (NTT INDYCAR SERIES & INDY NXT), flags, gaps, P2P, and tyres. |
+| **ESPN Public IndyCar API** | `https://site.api.espn.com/apis/site/v2/sports/racing/irl/scoreboard` & `site.web.api.espn.com/.../standings` | Great public alternative for schedules, standings, and live status if Azure blob endpoints are blocked on your network. |
+| **Custom JSON Feed / Proxy URL** | Any user-provided `http(s)://` URL | Advanced users running a local replay server, self-hosted telemetry proxy, or MyLaps/RIS relay. |
+
 ## Features
 
 - **All Indy Support:** Add **NTT INDYCAR SERIES** and/or **INDY NXT by Firestone** simultaneously via UI config flow (`indycar_*` and `indy_nxt_*` entity prefixes).
@@ -53,3 +64,7 @@ Prefix is `indycar` for NTT INDYCAR SERIES or `indy_nxt` for INDY NXT:
 ## Companion Dashboard Card & TV Backlight Blueprint
 
 Install **[Pit Lane Card](https://github.com/m3rg3d0wn/Pit-Lane)** via HACS for an animated floodlit Brickyard/Pagoda scene with Dallara Aeroscreen IndyCars, flashing Pace Car under caution, customizable Spoiler Shield, and 1-click Race & Caution Lights Blueprint!
+
+---
+
+*Disclaimer: This is an unofficial, non-commercial open-source community project for personal Home Assistant dashboards and is not affiliated with, endorsed by, or sponsored by INDYCAR, Penske Entertainment, Firestone, or ESPN.*
