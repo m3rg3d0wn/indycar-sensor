@@ -67,6 +67,18 @@ Install **[Pit Lane Card](https://github.com/m3rg3d0wn/Pit-Lane)** via HACS for 
 
 ---
 
+## Complete Home Assistant Motorsport Suite
+
+Love race-day dashboards & synced TV backlights? Check out the full trilogy:
+
+| Series | Dashboard Card & Race Lights Blueprint | Sensor Integration |
+| --- | --- | --- |
+| **Formula 1** | [**Pit Wall (F1)**](https://github.com/m3rg3d0wn/Pit-Wall) | [`Nicxe/f1_sensor`](https://github.com/Nicxe/f1_sensor) |
+| **NASCAR (Cup / Xfinity / Truck)** | [**Pit Road (NASCAR)**](https://github.com/m3rg3d0wn/Pit-Road) | [**`nascar-sensor`**](https://github.com/m3rg3d0wn/nascar-sensor) *(no API key)* |
+| **IndyCar (NTT INDYCAR & INDY NXT)** | [**Pit Lane (IndyCar)**](https://github.com/m3rg3d0wn/Pit-Lane) | [**`indycar-sensor`**](https://github.com/m3rg3d0wn/indycar-sensor) *(no API key)* |
+
+---
+
 ## Disclaimer & Terms of Use
 
 
