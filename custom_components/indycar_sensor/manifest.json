@@ -1,0 +1,12 @@
+{
+  "domain": "indycar_sensor",
+  "name": "IndyCar Sensor",
+  "codeowners": ["@m3rg3d0wn"],
+  "config_flow": true,
+  "documentation": "https://github.com/m3rg3d0wn/indycar-sensor",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/m3rg3d0wn/indycar-sensor/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
