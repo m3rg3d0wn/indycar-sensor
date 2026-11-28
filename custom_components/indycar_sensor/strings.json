@@ -3,13 +3,18 @@
     "step": {
       "user": {
         "title": "Add IndyCar Series",
-        "description": "Connect to IndyCar Race Control & ESPN public JSON feeds (zero API keys required). Add this integration twice if you want both NTT INDYCAR SERIES and INDY NXT simultaneously.",
+        "description": "Choose your IndyCar series and live data feed source (zero API keys required). Add this integration twice for both NTT INDYCAR SERIES and INDY NXT.",
         "data": {
           "series": "Series",
+          "data_source": "Live Feed Data Source",
+          "custom_feed_url": "Custom Live Feed URL (only for Custom JSON Feed)",
           "live_delay": "Default TV Live Delay (seconds)",
           "poll_interval": "Live Session Poll Interval (seconds)"
         }
       }
+    },
+    "error": {
+      "invalid_url": "Enter a valid http:// or https:// JSON feed URL."
     },
     "abort": {
       "already_configured": "This IndyCar series is already configured."
@@ -20,10 +25,15 @@
       "init": {
         "title": "IndyCar Sensor Options",
         "data": {
+          "data_source": "Live Feed Data Source",
+          "custom_feed_url": "Custom Live Feed URL (only for Custom JSON Feed)",
           "live_delay": "Default TV Live Delay (seconds)",
           "poll_interval": "Live Session Poll Interval (seconds)"
         }
       }
+    },
+    "error": {
+      "invalid_url": "Enter a valid http:// or https:// JSON feed URL."
     }
   }
 }

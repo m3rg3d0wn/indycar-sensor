@@ -7,9 +7,19 @@ PLATFORMS = ["sensor", "switch", "select", "number"]
 CONF_SERIES = "series"
 CONF_LIVE_DELAY = "live_delay"
 CONF_POLL_INTERVAL = "poll_interval"
+CONF_DATA_SOURCE = "data_source"
+CONF_CUSTOM_FEED_URL = "custom_feed_url"
 
 DEFAULT_LIVE_DELAY = 0
 DEFAULT_POLL_INTERVAL = 10
+DEFAULT_DATA_SOURCE = "auto"
+
+DATA_SOURCE_OPTIONS = {
+    "auto": "Auto (IndyCar Race Control + ESPN fallback)",
+    "indycar_rc": "Official IndyCar Race Control (indycar.blob.core.windows.net)",
+    "espn": "ESPN Public IndyCar API (site.api.espn.com)",
+    "custom_url": "Custom JSON Feed / Self-Hosted Proxy URL",
+}
 
 SERIES_META = {
     "indycar": {
@@ -31,7 +41,7 @@ SERIES_META = {
 }
 
 ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/racing/irl/scoreboard?season={year}"
-ESPN_STANDINGS_URL = "https://site.api.espn.com/apis/site/v2/sports/racing/irl/standings"
+ESPN_STANDINGS_URL = "https://site.web.api.espn.com/apis/v2/sports/racing/irl/standings"
 
 FLAG_NORMALIZE = {
     "green": "GREEN",
